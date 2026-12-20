@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="contect.css">
+    <style>
+        .reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+    </style>
+</head>
+
+<body>
+
+    <div class="navcontainer3">
+        <div class="h1_logo">
+            <img src="neathairpic.jpg" width="80" height="80">
+            <h1>DesignWithFatima</h1>
+        </div>
+        <div class="ul">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+        </div>
+    </div>
+
+
+
+
+    <form  class ="form" id="contactForm">
+        <div class="form_group">
+            <input type="text" id="fullname" placeholder="your Name">
+            <label for="fullname">full name</label>
+        </div>
+        <div class="form_group">
+            <input type="email" id="email " placeholder="your Email">
+            <label for="email">email</label>
+        </div>
+         <div class="form_group">
+            <input type="tel" id="phone " placeholder="Phone Number">
+            <label for="phone number">phone number</label>
+        </div>
+        
+        <div class="form_group">
+            <textarea id="message" placeholder=" your Message"></textarea>
+            <label for="message">message</label>
+        </div>
+       
+        <div class="button_wrapper">
+            <button type="sumbit">sumbit</button> <br><br><br><br>
+        </div>
+
+        <p id="formMessage"></p><br><br>
+
+    </div>
+
+
+
+
+    <div class="footer_wrapper">
+        <div class="left_3">
+            <h2>DesignWithFatima</h2>
+            <img src="neathairpic.jpg" width="300" height="300">
+        </div>
+
+        <div class="right_3">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+
+
+    <script src="contact.js">  </script>
+
+
+</body>
+
+</html>

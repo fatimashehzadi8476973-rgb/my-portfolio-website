@@ -1,0 +1,110 @@
+/*form*/
+body{
+    background-image: linear-gradient(90deg, #ffecd2 0%, #fcb69f 100%);
+}
+
+#contactForm>.form_group{
+    margin-top: 60px;
+    margin-bottom: 30px;
+    width: 700px;
+    margin-left: 500px;
+}
+
+#contactForm>.form_group input{
+    font-family: inherit;
+    color:inherit ;
+    font-size: 1.5rem;
+    display: block;
+    padding: 1.5rem 2rem;
+    border-radius: 3px;
+    border: none;
+    width: 100%;
+    border-bottom: 2px solid #11122b;
+    transition: all 0.3s;
+    margin-bottom: 20px;
+}
+#contactForm textarea{
+    margin-top:30px;
+    margin-bottom: 20px;
+    width: 100%;
+    height: 250px;
+    border-radius: 3px;
+    border: 3px solid #11122b;
+    font-family: sans-serif;
+    color: inherit;
+    padding: 1.5em 2rem;
+    transition: all 0.3s;
+}
+#contactForm button{
+    margin-top: 30px;
+    padding: 10px 25px;
+    margin-left: 500px;
+    font-size: 1.25em;
+    font-family: sans-serif;
+    color: #11122b;
+    background-color: #cea135;
+    border: none;
+    border-radius: 3px;
+    transition: all 0.3s;
+    outline: none;
+    transform: 0.3s;
+}
+#contactForm label {
+    font-weight: 800px;
+    font-size: 1.25rem;
+    margin-left: 2rem;
+    font-family: sans-serif;
+    color: #cea135;
+    display: block;
+    transition: all 0.3s;
+    visibility: hidden;
+    opacity: 0;
+}
+
+
+#contactForm input:focus {
+    box-shadow: 0 1rem 2rem rgba(0,0,0,0.1);
+    outline: none;
+    border-bottom: 3px solid #cea135;
+}
+
+#contactForm textarea:focus{
+    box-shadow: 0 1rem 2rem rgba(0,0,0,0.2);
+    outline: none;
+    border: 3px solid #cea135;
+    
+}
+#contactForm input:focus + label, .form textarea:focus + label {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Scroll Reveal Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Contact Form Feedback Message */
+#formMessage {
+  margin-top: 12px;
+  font-weight: bold;
+  font-size: 20px;
+}

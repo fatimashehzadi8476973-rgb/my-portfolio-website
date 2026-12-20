@@ -1,0 +1,73 @@
+.card_wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 150px;
+    
+   
+
+}
+
+.card_wrapper>.width_wrapper {
+    width: 1250px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+  gap: 30px;
+    
+}
+
+.main {
+    border: 1px solid rgb(153, 151, 151);
+    border-radius: 10px;
+    height: 500px;
+    width: 350px;
+    background-color: whitesmoke;
+    box-shadow: 30px 30px 30px rgb(143, 138, 138);
+
+}
+
+.main>.image img {
+    border: 1px solid rgb(95, 88, 88);
+    border-radius: 10px 10px 0px 0px;
+}
+
+
+
+.text {
+    color: rgb(5, 5, 5);
+    line-height: 25px;
+    font-size: larger;
+    font-weight: 900;
+    margin-top: 40px;
+    line-height: 30px;
+
+}
+.design_heading_wrapper{
+    display: flex;
+    justify-content: center;
+     text-shadow: 30px 30px 30px rgb(75, 72, 72);
+}
+.design_heading_wrapper>.courses_heading_wrapper h1{
+    font-size: 70px;
+    padding: 100px;
+    font-style: italic;
+    font-weight:900 ;
+
+}
+.total_wrapper{
+   
+     background-image: linear-gradient(90deg, #ffecd2 0%, #fcb69f 100%);
+}
+.text button{
+    margin-top: 30px;
+    font-size: larger;
+    font-weight: bolder;
+    background-color: #fcb69f;
+    border: #fcb69f solid 3px;
+    border-radius: 50px;
+    height: 60px;
+    width: 150px;
+
+
+}
